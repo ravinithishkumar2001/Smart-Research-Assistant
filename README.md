@@ -546,4 +546,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-*This project was created as a demonstration of LangGraph's capabilities for building production-ready, stateful AI agent systems with human-in-the-loop workflows and persistent state management.*
+*This project was created as a demonstration of LangGraph's capabilities for building production-ready, stateful AI agent systems with human-in-the-loop workflows and persistent state management.*#   S m a r t - R e s e a r c h - A s s i s t a n t  
+ 
